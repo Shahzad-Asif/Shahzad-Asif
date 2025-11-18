@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shahzad 👋  
+Junior Pricing Ops Analyst | Data Analyst | SQL • Excel • Python
 
-<!--
-**Shahzad-Asif/Shahzad-Asif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 CS Gradute
+- 📊 Interested in Data Analytics, Pricing, and BI
+- 💼 Internship experience in Pharma industry
+- 🔍 Currently learning: SQL, Python, Power BI
 
-Here are some ideas to get you started:
+## 🧰 Tech Skills
+- SQL (MySQL, Metabase)
+- Excel (Advanced)
+- Power BI (Dashboards)
+- Python (Pandas, NumPy)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact Me
+- LinkedIn: *www.linkedin.com/in/shahzad-asif-701b05283*
+- Email: *contactwithshahzadasif@gmail.com*
